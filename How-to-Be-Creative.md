@@ -37,9 +37,11 @@ In my previous position, when I was trying to come up with new grey-hat strategi
 That's how we ended up flooding the market with thousand of front websites, and importing bits of Wikipedia articles and Dall-E images into these pages that were just glorified bot-trickers.
 
 * Steal & twist
+
 Something that I found SO helpful when I was making music: stealing. I put a Rachmaninoff melody in a rap song. Steal and make it your own. Just don't steal like a thief - steal like Kanye: give credit and pay royalties! Steal and then twist! Steal and ask "but how does that fit ME? How do I make it mine?" and it'll naturally change. 
 
 * Impersonate 
+
 What would Kendrick come up with on this R&B beat? What would Bill Gates do if he was facing that problem? What would my therapist say if I told her that? What would picasso paint next to this shape?
 And you can mix fields - What would my presentation look like if it was Guernica? What style of storytelling would my dog create? 
 
