@@ -94,4 +94,33 @@ The worst that can happen: 0 better idea. The best: MANY much better ideas.
 
 ChatGPT itself, currently (GPT4o), is not super creative. Whenever I prompt it for an idea it's unoriginal (even when told to be original).
 BUT, just like us, ChatGPT's creativity develops as it goes.
-ChatGPT is GREAT at coming up with long lists, that you can modify ad eternam. 
+ChatGPT is GREAT at coming up with long lists, that you can modify ad eternam. And then YOU can find something good in it, that'll either prompt a good idea in you, or server as a new prompt to guide ChatGPT in a more specific direction.
+For example, two weeks ago I made a cap that I found very funny. I wrote: "You look like your parents love you". I wanted something both funny and also nice, as opposed to mean.
+Because I liked it, I asked ChatGPT to use this base and try to spin of similar ideas. 
+Here was my prompt:
+> Give me 50 funny and positive 1 liners that start with "you look like".
+For example: "You look like your parents love you".
+
+ChatGPT then gave me a list of 50 mostly bad ideas, but 2 of them triggered my next idea!
+34 was "ou look like you bring out the best in people."
+47 was "You look like you make the world a better place."
+Both pretty meh, but they triggered my next idea, which is now on my favorite tee shirt: "I TALKED TO YOUR FRIENDS AND THEY'RE SO GLAD YOU EXIST", in a bright gorgeous orange-red font. 
+
+Chat GPT Can also be great to help you complete ideas.
+Sometimes I'll have the start of a joke in my head, but no punchline. I'll tell ChatGPT: complete this sentence ..... give me 50 options. 
+And I've also used it when I had the punchline but not the joke, or when I had the shape of a joke but no words!
+I think it might've *not* worked only once, out of 10 times I prompted it for ideas.
+
+* Write it
+
+There's just something about pen and paper. It does something for us, at least for those of us that have learned that way. It seems like the mind flows freer and I can't really explain why. Maybe your hand moves more freely and that relaxes you, maybe you have a more special relationship to your thing when you feel the paper and each letter is a different movement, unlike on the computer. I don't know! But it's another context in which to think and see your thing, and for some reason it's better than the computer.
+
+* Draw it 
+
+Same idea really! Drawing make the thing different still. If you're Napoleon, you'll probably get very different creative answers from your brain if you write what you know, versus if you draw it. More new angles. 
+
+All of these things can be mixed together. What is it like to draw a song idea? I don't know but it would probably do something interesting. You can ask ChatGPT to generate 20 military strategies in the style of Monet...
+
+SO MANY COMBINATIONS.
+
+Thank you for reading. 
