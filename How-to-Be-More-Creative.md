@@ -11,7 +11,8 @@ Here's how to maximize your chances.
 
 Maybe the overall general principle is that you need to mix your thing with other things. You can mix it with other ideas, other movements, other contexts, other shapes...
 And you should also try mixing even if that doesn't make sense. 
-Another mistake is to stifle your creativity by stopping too early. Because you think creative people come up with amazing ideas just like that. Also, you mistakenly think that great pieces involve one giant incomprehensible mesh. More often it's very simple bits, but there are loads, and you don't understand them. When you know that, you realize that you can also, with time, stack up lots of easy bits together to build something impressive. 
+Also, a common mistake is to stifle your creativity by stopping too early. Because you think creative people come up with amazing ideas just like that. You might also mistakenly think that great pieces of creation involve one giant incomprehensible mesh. "Genius..."
+More often it's very simple pieces added together, but there are loads of them and you don't understand them. When you know that, you realize that you can also, with time, stack up lots of simple bits together and also build something impressive. 
 Anyway, I should just write the list. 
 
 ### How to be creative with your thing
