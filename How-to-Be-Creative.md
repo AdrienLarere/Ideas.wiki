@@ -42,9 +42,56 @@ Something that I found SO helpful when I was making music: stealing. I put a Rac
 
 * Impersonate 
 
-What would Kendrick come up with on this R&B beat? What would Bill Gates do if he was facing that problem? What would my therapist say if I told her that? What would picasso paint next to this shape?
+What would Kendrick come up with on this R&B beat? What would Bill Gates do if he was facing that problem? What would my therapist say if I told her that? What would Picasso paint next to this shape?
 And you can mix fields - What would my presentation look like if it was Guernica? What style of storytelling would my dog create? 
+If you're skeptical that your dog could come up with a good storytelling - that's not the point. The point of this whole document is to highlight that, since creativity comes from making novel associations, taking your things in many new dimensions and looking at it from new and weird angles is what will yield creative results, and what will take you where others haven't been. It's not about what your dog would do, it's about what weird angle your brain will think about your thing from, when you ask it to imagine what your dog would do. 
 
 * Add constraints 
 
+Everyone says it and it's true: constraints bolster creativity. I think it may be because something is better than nothing, as a starting point?
+If I tell you: "Your idea can only be like that shape or that format", it'll be easier for you to start brainstorming from that particular shape I gave you, and to try to exhaust the space. 
+Having no constraints can leave you feeling like you have no idea where to start. So you can start by giving yourself a constraint. 
+If you're a photographer: my next picture can only be upside down. What even looks good upside down? Suddenly the constraint forces you in a creative direction. My next picture can only be something that starts with the letter B. Etc. 
 
+* Accept mediocrity, embrace quantity
+
+There is no creative person who consistently one-shots amazing creations.
+Bad ideas are the default and accepting that will free you. Your reaction to a bad idea should never be "it's bad" when you generate it*.
+Your reactions should be one of:  
+-Next idea.  
+-I'll revisit that later.  
+-Can I mix this with a previous idea?  
+-If this is true then idea B is...  
+-If this is wrong then idea B is...  
+Truly, you must embrace that creativity comes from good idea in a pool of bad ones, not from a stroke of genius from a creative.
+Challenge yourself: come up with 20 ideas about your thing. I bet you many won't be bad.
+*Later, when you've switched from the idea-generating mode to the idea-judging mode, you should of course judge your ideas, to only keep the best.
+
+* Take a hike
+
+Just another way of coming at your thing from another angle. Apparently being able to look far helps creativity; either way, what does is giving your mind a new background (what you see outside) and that it changes (since you're walking).
+Nature also feels very very right for a lot of people, myself included. 
+Walking is good for you, so is being in nature. You also want to milk your thing out of novel ideas? Take a walk in nature and get three birds with one stone. 
+
+* Don't brainstorm with everyone
+
+Brainstorming can _decrease_ creativity. This is true in most groups, where the fear of judgment will stifle everyone's creativity. 
+Do not brainstorm with people unless they love whacky ideas and you both have a tolerance for manic states. Play "yes and" with your ideas. Build up together, don't cut.
+Brainstorming with nonjudgmental people who get excited with you can definitely be a huge plus because it is extremely likely they'll come up with things that you didn't think of. But then there's always the question of "this amazing thing they thought of, would I not have thought of it eventually on my own anyway?". So the best way to maximize novelty is to first generate on your own, and then share and get excited together, build on eachother's ideas. 
+
+* Think about it for 30 seconds, think about it for 5 minutes, think about it all the time
+
+Expanding on the first point because it is BAFFLING how many people will say they aren't creative after spending literally 10 SECONDS on their thing. Especially if those 10 seconds are used to complain about not being creative. Embrace mediocrity and quantity, and keep twisting the idea for 30 seconds.
+People basically think their instant feeling about something is the same as their idea after spending 5 minutes on it. IT IS NOT.
+If you do not hold onto your first idea and try to rationalize why it's good, you'll most likely stumble on a better one, or a counter, or something else, after 30 seconds. 
+
+* Don't marry the first ones
+
+Again, this is semi redundant but even if you like the first one, keep going. You're not losing it, you can write it down! You're just saying "I will resist my desire to be done and my fear that the rest of my ideas will suck. This first one may very well be the best thing I come up with, but I will still explore the possibilities for another 4 minutes".
+The worst that can happen: 0 better idea. The best: MANY much better ideas.
+
+* Use ChatGPT
+
+ChatGPT itself, currently (GPT4o), is not super creative. Whenever I prompt it for an idea it's unoriginal (even when told to be original).
+BUT, just like us, ChatGPT's creativity develops as it goes.
+ChatGPT is GREAT at coming up with long lists, that you can modify ad eternam. 
