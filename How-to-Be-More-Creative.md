@@ -1,7 +1,9 @@
 On this page I'll list the best ways I've found to increase my creativity.
-I've always been labelled as creative so if you weren't you'd be right to doubt my claims that you could be creative too.
-I've simply noticed that a significant portion of my ideas came to me as I was purposefully trying to get them.
-This indicates to me that, although you may start with a different creativity level, you can still increase it by adopting these behaviors. 
+I've always been labelled as creative, so skepticism for my claim "you can be it too" is appropriate.
+First, please accept that there is no chance creativity is a 0 or 100% thing for everyone. It's a scale like most everything, and you and I score somewhere on that scale. (It's probably multi-dimensional but that's a topic for another day).
+If that's true, then there are no "uncreative" people. Just less creative. Or people who haven't tried to create. 
+So.
+I've noticed that a significant portion of my ideas came to me as I was purposefully trying to get them. This tells me that although you may start with a lower creativity level, you can increase it by adopting these behaviors. 
 
 This is not an ordered list.
 
@@ -9,18 +11,22 @@ Here the starting point is that you have a thing. The thing can be a field like 
 So you have your thing, and you want to be more creative with it. You want to find the best attacking move, or a novel insight, or a visual no one's seen before.
 Here's how to maximize your chances.
 
-Maybe the overall general principle is that you need to mix your thing with other things. You can mix it with other ideas, other movements, other contexts, other shapes...
-And you should also try mixing even if that doesn't make sense. 
-Also, a common mistake is to stifle your creativity by stopping too early. Because you think creative people come up with amazing ideas just like that. You might also mistakenly think that great pieces of creation involve one giant incomprehensible mesh. "Genius..."
-More often it's very simple pieces added together, but there are loads of them and you don't understand them. When you know that, you realize that you can also, with time, stack up lots of simple bits together and also build something impressive. 
+As I see it, there are twoo general principles of creativity: mixing, and quantity.
+You need to mix your thing. You can mix it with other ideas, movements, contexts, shapes... You should try mixing even if that doesn't make sense.
+And you need to generate. A lot. And merrily go through many terrible ideas. 
+
+Further, a common mistake is to stop too early. You think creative people come up with amazing ideas. You wrongly believe in the genius spark. You might also mistakenly think that great pieces of creation involve one giant incomprehensible mesh. Again: "Genius..."
+More often than not a great creation is made of relatively simple pieces added together. The trick is that there are loads of them and that you don't understand them.
+When you've assimilated that you realize that you too can in time stack up lots of simple parts together, and also build something impressive. 
 Anyway, I should just write the list. 
 
 ### How to be creative with your thing
 
 * Think about the thing all the time. 
 
-This advice is amazing. At university I became friends with my Evolutionary Psychology teacher. Initially he hated me because he thought I was challenging him (I was, because I didn't get it!) It was my first time coming across the theory of evolution and it seemed too good to be true. So I kept asking questions to break it. I couldn't. Turns out the theory of evolution is legit lol. I became so deeply obsessed with all the ramifications that I thought about it all the time. What if this is true? What if that is true? We ended up co-writing 2 papers about the most random stuff - one about sexual fluidity, the second about high unattractiveness. If I hadn't thought of it all the time, I wouldn't have come up with my theories. 
-The way that I do this intentionally now is that if I have a thing I'm struggling with, I automatically think "I need to think about this way more" and I go on walks with the idea. Or meditations with the idea.
+This advice is amazing. At university, I became friends with my Evolutionary Psychology professor. Initially, he hated me because he thought I was challenging him (I was, because I didn't get it!) It was my first time coming across the theory of evolution and it seemed too good to be true. So I kept asking questions to break it. I couldn't. Turns out the theory of evolution is legit lol. I became so deeply obsessed with all the ramifications that I thought about it all the time. What if this is true? What if that is true? We ended up co-writing 2 papers about the most random stuff - one about [sexual fluidity](https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1002/ijgo.14035), the second about [high unattractiveness](https://www.sciencedirect.com/science/article/abs/pii/S1570677X17302204). 
+Think about it all the time. More time for a lucky thought, more environments through which you carry your thing that could spark a novel insight, more moods through which you'll consider your thing. 
+The way that I do this intentionally now is that if I have a thing I'm creatively struggling with, I have an automated "I need to think about this way more" and I go on walks with the idea, meditations with the idea, couch laze-overs with the idea...
 
 * Get sleepy with it
 
