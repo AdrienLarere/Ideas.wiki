@@ -151,7 +151,7 @@ Essentially the same idea! Drawing make the thing different still. If you're Nap
 
 ***
 
-## ChatGPT Ways To Be More Creative I've Used & Loved
+## ChatGPT-Suggested Ways To Be More Creative I've Used & Loved
 
 **_Reverse Brainstorm: How Can I Break It, How Can I Make It Worse_**
 
