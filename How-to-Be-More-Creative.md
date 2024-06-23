@@ -149,6 +149,28 @@ There's just something about pen and paper. It does something for us, at least f
 
 Essentially the same idea! Drawing make the thing different still. If you're Napoleon, you'll probably get very different creative answers from your brain if you write what you know, versus if you draw it. Another way of perceiving your thing from new angles.   
 
+***
+
+## ChatGPT Ways To Be More Creative I've Used & Loved
+
+**_Reverse Brainstorm: How Can I Break It, How Can I Make It Worse_**
+
+**_Take A Break_**
+
+**_Play_**
+
+**_Change Your Routine/Environment_**
+
+**_Challenge Your Beliefs_**
+
+**_Braindump_**
+
+**_Use Random Words Generators / Generate Random Prompts_**
+
+**_Join Creative Communities_**
+
+**_Question Everything_**
+
      
 ***
     
