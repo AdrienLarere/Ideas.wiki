@@ -143,19 +143,20 @@ I think it's *not* worked once, out of 15+ times I prompted it for ideas.
 
 **_Write It_**   
  
-There's just something about pen and paper. It does something for us, at least for those of us that have learned that way. It seems like the mind flows freer and I can't really explain why. Maybe your hand moves more freely and that relaxes you, maybe you have a more special relationship to your thing when you feel the paper and each letter is a different movement, unlike on the computer. I don't know! But it's another context in which to think and see your thing, and for some reason it's better than the computer.
+There's just something about pen and paper. It does something for us, at least for those of us that have learned that way. It feels like the mind flows freer and I can't explain why. Maybe our hand moves more freely and that is soothing, maybe we have a more special relationship to our thing when we feel the paper and each letter is a different movement, unlike on the computer. I don't know! But it's another context in which to think and see your thing, and for some reason, it's better than the computer.
 
 **_Draw It_**   
 
-Same idea really! Drawing make the thing different still. If you're Napoleon, you'll probably get very different creative answers from your brain if you write what you know, versus if you draw it. More new angles.   
+Essentially the same idea! Drawing make the thing different still. If you're Napoleon, you'll probably get very different creative answers from your brain if you write what you know, versus if you draw it. Another way of perceiving your thing from new angles.   
 
      
 ***
     
 
-All of these things can be mixed together. What is it like to draw a song idea? I don't know, but it would probably do something interesting. You can ask ChatGPT to generate 20 military strategies in the style of Monet...  
+All of these things can be mixed. What is it like to draw a song idea? Not sure, but it would probably do something interesting!   
+What if you ask ChatGPT to generate 20 military strategies in the style of Monet...   
   
 SO. MANY. COMBINATIONS. So much more than we'd normally try to come up with. You're probably at 5% of your creative potential without this list.  
 Or I'm wrong! 🤭  
   
-Thank you for reading.
+Thank you for reading :)
