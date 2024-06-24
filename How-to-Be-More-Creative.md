@@ -21,6 +21,7 @@ And you need to generate. A lot. And merrily go through many terrible ideas.
 Further, a common mistake is to stop too early. You think creative people come up with amazing ideas. You wrongly believe in the genius spark. You might also mistakenly think that great pieces of creation involve one giant incomprehensible mesh. Again: "Genius..."  
 More often than not a great creation is made of relatively simple pieces added together. The trick is that there are loads of them and that you don't understand them.  
 When you've assimilated that you realize that you too can in time stack up lots of simple parts together, and also build something impressive. 
+I've not included alcohol and drugs in the list because of the side effects. There are more than enough sober methods to be 20X more creative. But yes, both being drunk & high will shift your perceptive angles.
 Anyway, I should just write the list.   
 
 ### How to be creative with your thing
@@ -149,8 +150,17 @@ There's just something about pen and paper. It does something for us, at least f
 
 Essentially the same idea! Drawing make the thing different still. If you're Napoleon, you'll probably get very different creative answers from your brain if you write what you know, versus if you draw it. Another way of perceiving your thing from new angles.   
 
+**_Actually Sleep_**   
+
+You're tired. You've tried a lot already.   
+Trust me, it's not going to happen tonight.   
+Write down any burning idea or method you just thought of, scribble how you feel to leave that unrest on the paper instead of in your head... and sleep.   
+Your mind will regroup and evaluate everything you did. You might wake up having concocted a better idea than if you stayed awake.   
+More importantly you'll be fresh and ready, and what seemed impossible last night could have an unbelievably obvious answer in the daylight.
+
 ***
 
+**_BONUS ROUND_**
 ## ChatGPT-Suggested Ways To Be More Creative I've Used & Loved
 
 **_Reverse Brainstorm: How Can I Break It, How Can I Make It Worse_**
