@@ -81,7 +81,7 @@ Etc, etc, etc.
 **_Accept Mediocrity, Embrace Quantity_**
 
 There is no creative person who consistently one-shots amazing creations.   
-Bad ideas are the default, accepting that will free you. Your reaction to a bad idea should never be "it's bad" when you generate it+.
+Bad ideas are the default, accepting that will free you. Your reaction to a bad idea should never be "it's bad" when you generate it*.   
 Your reactions should be one of:    
 - "Next one"  
 - "I'll revisit that later"  
@@ -91,7 +91,7 @@ Your reactions should be one of:
 Truly, you must embrace that creativity comes from good ideas... in a pool of bad ones. Don't worry about strokes of genius.  
 In fact, challenge yourself to the opposite: come up with 20 ideas about your thing. I bet you many won't be bad.   
 
-+Later, when you've switched from the idea-generating mode to the idea-judging mode, you should of course shoot down your worse ideas and only keep the best ones. However, this should not be done during the idea generation phase.
+*Later, when you've switched from the idea-generating mode to the idea-judging mode, you should of course shoot down your worse ideas and only keep the best ones. However, this should not be done during the idea generation phase.
 
 **_Take a Hike_**
 
@@ -161,9 +161,9 @@ More importantly you'll be fresh and ready, and what seemed impossible last nigh
 
 **_Write Everything Down_**  
 
-If you write everything down, your mind will keep working in the background as you write. More ideas will pop.   
+Every time you have an idea, write it down. Your mind will keep working in the background as you write. More ideas will pop.   
 After you've forgotten what you wrote, you'll read it again and _more_ novel thoughts will come.   
-This little maintenance can generate a lot of passive creative income.     
+This little maintenance can generate a lot of passive creative thoughts.     
 I have not used it myself but I hear that the note taking tool called Obsidian is amazing at storing your notes in a way that helps you see the connections between different concepts you've written about.   
 
 ***
@@ -173,35 +173,37 @@ I have not used it myself but I hear that the note taking tool called Obsidian i
 
 **_Reverse Brainstorm: How Can I Break It, How Can I Make It Worse_**
 
-Especially if you're trying to build a product that will be used by others, asking yourself how you can break it will help you find and prevent these scenarios. 
-Asking how you can make it _worse_ might illuminate features of your thing that were already making it worse, and you hadn't noticed.
+Especially if you're trying to build a product that others will use, asking yourself how to break it will help you find (and later work to prevent) these scenarios. 
+Asking how you can make it _worse_ might illuminate features of your thing that were already making it worse, which you hadn't noticed.   
 
 **_Take A Break_**
 
 You're already tried. You're tired. Take a break.   
-What you'll come up with now, empty, will definitely not be as good as what you'll come up with a refreshed mind. Now is the time to _stop_ thinking about it!
+What you'll come up with now, empty, will not be as good as what you'll come up with a refreshed mind. Now might be the time to _stop_ thinking about it...
 
 **_Braindump_**   
 
-Write everything you know. Push yourself to add more if you think you've already written everything.   
-Do the same but in drawing now.   
-You should see new connexions appear.
+Write everything you know in one sitting. Push yourself to add more if you think you've already written everything.   
+Now do the same, but this time _draw_ everything.   
+New connections will appear.
 
-**_Use Random Words Generators / Generate Random Prompts_**
+**_Use Random Word Generators / Generate Random Prompts_**
 
 You're a refracting prism.     
-Try to put something weird inside of you and see what happens. Ask ChatGPT to generate 10 random words, and then 10 concepts based on your idea plus those original 10 words. Do it yourself first before asking ChatGPT.   
+Try to put something weird inside of you and see what happens. Ask ChatGPT to generate 10 random words. Now come up with 10 concepts based on your idea plus those original 10 words. Now ask ChatGPT to do it.
 
 **_Join Creative Communities_**
 
-Alone (or Alone + ChatGPT), you can only imagine / see / generate so much.   
-With other creatives around you, not only will you encounter more original ideas, you'll most importantly have more _fun_ with your people, and fun is the source of everything because unfun things die a premature death.   
+Alone (or Alone + ChatGPT), you can only imagine so much.   
+With other creatives around you, you will get two main benefits:
+-  Encounter a greater number of original ideas,
+- You'll have more _fun_ with your people. Fun is the source of everything because unfun things die early.   
 
 **_Question Everything_**
 
 Constantly ask "How" and "Why" of the world around you.  
-This is always a good meta-principle for creativity: let everything in.
-The opposite is true for those who have already done that: completely closing in and censoring as much as you can from the outside world will yield more creative results than staying connected to the nonstop "why" soup. 
+This is a great meta-creativity principle: let everything in.
+The opposite is true for those who have already let it all in: completely closing up and censoring as much as you can from the outside world will yield more creative results than staying connected to the nonstop "why" soup. 
      
 ***
     
