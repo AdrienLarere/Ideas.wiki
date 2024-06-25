@@ -163,7 +163,7 @@ More importantly you'll be fresh and ready, and what seemed impossible last nigh
 If you write everything down, your mind will keep working in the background as you write. More ideas will pop.   
 After you've forgotten what you wrote, you'll read it again and _more_ novel thoughts will come.   
 This little maintenance can generate a lot of passive creative income.     
-I have not used it myself but I hear that the Note Tool called Obsidian is amazing at storing your notes in a way that specifically favors concepts influencing each other, and help you connect the dots.   
+I have not used it myself but I hear that the note taking tool called Obsidian is amazing at storing your notes in a way that helps you see the connections between different concepts you've written about.   
 
 ***
 
