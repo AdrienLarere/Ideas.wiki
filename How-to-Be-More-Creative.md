@@ -1,4 +1,5 @@
-_This version was written without an AI assistant, edited without an AI assistant, and self-corrected without an AI assistant. I will use ChatGPT later to polish it even more and get more ideas._
+_This version was first written without an AI assistant, edited without an AI assistant, and self-corrected without an AI assistant.
+Later, I used ChatGPT later to polish sentences & grammar while keeping my voice. I also used it to generate more ideas - AI-generated ideas are separated from the main body._
 
 In this essay I'll list the best ways I've found to increase my creativity.  
 I've always been labelled as creative, so skepticism for my claim "you can be it too" is appropriate.  
