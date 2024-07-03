@@ -4,7 +4,7 @@ Probably!
 
 A better question could be:   
    
-**Will _we_ build an AI that will kill us all?**  
+### Will _we_ build an AI that will kill us all?**  
   
 Probably!
 
