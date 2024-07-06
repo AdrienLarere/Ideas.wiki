@@ -87,10 +87,20 @@ and
 ...is absolutely huge.  
 We should _of course_ avoid the second scenario as well, but I think that not enough people appreciate the massive difference between the two. 
 
-As I see it, Human SuperGenius AIs cannot turn the solar system into a giant computer network where no intelligent life survives for a millisecond (microscopic enough life like water bears, maybe).  
-But of course they can absolutely do enormous bad:
-- Nuclear war 
-- Helping dictators build the perfect dictatorship
-- Help build the ASI that will turn the solar system into a giant computer network...
+As I see it, Human SuperGenius AIs cannot turn the solar system into a giant computer network where no intelligent life survives for a millisecond (microscopic enough life like tardigrades, maybe).  
+But of course they can still do enormous bad:
+- Help create super dangerous weapons
+- Help build & maintain the perfect dictatorship
+- Help build the ASI that will turn the solar system into a giant computer network... 
+
+So yeah, still not amazing. 
+
+Still, compared to my previous model (we die in 2027), with this one we get several _more_ years for potential good:
+
+- Surprise breakthrough(s) in alignment research 
+- Surprise global agreement to limit AI capabilities
+- Surprise global agreement to boost alignment progress
+- ASI research is harder than we thought / needs more computer or hardware than we have and stalls more than expected
+
 
 Why might I be wrong?
