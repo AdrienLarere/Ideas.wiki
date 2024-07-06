@@ -1,3 +1,5 @@
+_Some definitions at the end_
+
 ### Will AI Kill Us All?
 
 Probably!
@@ -69,11 +71,12 @@ The second problem is: will they become superintelligent?
 What I mean here is, the kind of intelligence which is vastly beyond our comprehension, which can invent new technologies, new art forms, etc.   
 I used to be confident that they would.  
   
-Now, I've been convinced (by Yan Lecun especially, but also by my own use) that LLMs are uncreative intelligences, because they mostly rehash absorbed knowledge without creating something new or without the ability to do so purposefully. They are only as smart as the sum of knowledge that they have been trained on. 
+Now, I've been convinced (by Yan Lecun especially, but also by my own use) that LLMs are uncreative intelligences, because they mostly rehash absorbed knowledge without creating something new or without the ability to do so purposefully. They are only as smart as the sum of knowledge that they have been trained on.  
+This would mean that the intelligence exponential that we are seeing for AIs will not grow to infinity, but will start plateauing once all the most intelligent sources of knowledge available have been used to train the AIs. 
 
-If that is true, the intelligence of LLMs would eventually asymptote to human supergenius, or a fixed amount above that (as I'm sure they'll be able to do some economies of scale + achieve new qualities with the sheer volume of thought they would be able to do).
+If that is true, the intelligence of LLMs would eventually asymptote to human supergenius, or a fixed amount above that (as I'm sure they'll be able to do some economies of scale + achieve new qualities with the sheer volume of thought they would be able to do).  The AI cannot be much smarter than the sum of the combined intelligence sources that train it. 
 
-But if my two new beliefs are true:
+If my two new beliefs are true:
 * LLMs are tools not agent
 * LLMs can only be human supergenius + but not ASI
   
@@ -100,7 +103,15 @@ Still, compared to my previous model (we die in 2027), with this one we get seve
 - Surprise breakthrough(s) in alignment research 
 - Surprise global agreement to limit AI capabilities
 - Surprise global agreement to boost alignment progress
-- ASI research is harder than we thought / needs more computer or hardware than we have and stalls more than expected
+- ASI research is harder than we thought or needs more compute/hardware than we have, and stalls more than expected
 
 
 Why might I be wrong?
+
+
+
+***
+
+AI: Artificial Intelligence.  
+AGI: Artificial General Intelligence, where the concept of "general" means human-level intelligence.  
+ASI: Artificial Super Intelligence. Greater than human intelligence.
