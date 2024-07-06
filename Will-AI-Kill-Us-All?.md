@@ -21,9 +21,7 @@ It looks pretty good to you in training, for a few years you are a trillionaire,
 
 With LLMs getting smarter at each new release, it looks like we'll get AGI/ASI between 2025 to 2027. Then it's Goodbye World!
 
-This is a good summary what I have believed for the last 5 years. Over the last few months my beliefs have changed a little. 
-
-Did they change much?  
+This is a good summary of what I have believed for the last 5 years. Over the last few months my beliefs have changed a little. Did they change much?  
   
 About the fundamental existential risk of AI - No.
   
@@ -46,17 +44,53 @@ My beliefs, as of late:
   
 Why did I move away from believing LLMs (think GPT-7) would kill us?
   
-It's a mix of my personal experience using the LLMs (mostly GPT4/4o and Claude 3.5 sonnet) and of my reading/listening to people working on AI directly - like Yann LeCun.     
-Basically, I previously modeled the progress rate of the LLMs, from one iteration to the next, as an exponential to infinite intelligence.  
-Now I model it as as an exponential to genius human intelligence. This alone would be a huge problem if LLMs had any sort of agency. But (and this is my second belief update) it really seems like they don't.
+It's a mix of my personal experience using LLMs (mostly GPT4/4o and Claude 3.5 sonnet) and of my reading/listening to people working on or close to AI - like Yann LeCun, David Shapiro, Leopold Aschenbrenner. You could say that I come at it from an Eliezer Yudkowsky + Paul Christiano perspective.     
+  
+I previously modeled the progress rate of the LLMs, from one iteration to the next, as an exponential to infinite intelligence.  
+Now I model it as as an exponential to genius human intelligence. This alone would be an existential crisis, if LLMs were agentic.   
+But (and this is my second belief update) it just seems to me that they don't.  
+  
 Where last year I thought -  
 "_Maybe_ LLMs will become agentic next year!"   
-Today I don't think that property would emerge from just more compute. It really seems like LLMs they are just _tools_.  
+Today I don't think that property would emerge from just more compute. It really seems like LLMs they are _tools_.  
 And sure, you could say that they are pretending to be just tools until they're powerful enough to take over...  
-But a dumber model would not have had that thought and would've blundered.   
-Right now, I don't see any agentic behaviour, and this contradicts my previous model that AIs would have goals that would conflict with ours etc!   
-You ask the LLM something, it gives you the answer. It does seem like the AI doesn't have a preference for a word state.  
-Some people had prophethized that even Oracle AIs that simply answer questions would be dangerous, because they'd prefer simpler world states over more complicated ones, so they'd give you answers that'd lead you to destroy the world / make it so that everything is infinitely void and simple to predict.  
-But it really doesn't seem like ChatGPT _prefers_ one state of the world over another!
+But if that really was the LLM-trying-to-escape's plan, at this level of intelligence I'm convinced it would've blundered.   
   
+Right now I don't see any agentic behaviour, and this contradicts my previous model, which believed that AIs would have goals in conflict with ours. 
+You ask the LLM something, it gives you the answer. It does seem like the AI doesn't have a preference for a word state.  
+Some had prophesized that even Oracle AIs (who are superintelligent but only answer questions) would be an existential risk despite their seemingly limited capabilities. The theory goes: these Oracles would prefer simpler world states over more complicated ones, because they are simpler to predict (& thus give answers about). So they'd give you answers that'd lead you to destroy the world / make it so that everything is infinitely void and simple to predict.   
+
+The LLMs seem somewhat close to Oracles. Not in design perhaps but in practice. And I don't have the impression that ChatGPT or Claude _prefer_ one state of the world over another!   
+  
+That's one thing: LLMs appear to be tools, not agents.  
+  
+The second problem is: will they become superintelligent?
+
+What I mean here is, the kind of intelligence which is vastly beyond our comprehension, which can invent new technologies, new art forms, etc.   
+I used to be confident that they would.  
+  
+Now, I've been convinced (by Yan Lecun especially, but also by my own use) that LLMs are uncreative intelligences, because they mostly rehash absorbed knowledge without creating something new or without the ability to do so purposefully. They are only as smart as the sum of knowledge that they have been trained on. 
+
+If that is true, the intelligence of LLMs would eventually asymptote to human supergenius, or a fixed amount above that (as I'm sure they'll be able to do some economies of scale + achieve new qualities with the sheer volume of thought they would be able to do).
+
+But if my two new beliefs are true:
+* LLMs are tools not agent
+* LLMs can only be human supergenius + but not ASI
+  
+Then while they can contribute to really really really really really bad stuff for humanity, they do not pose an existential threat.
+
+I know that for some, this is not much relief, but for me the distinction between... 
+* Literally every human dies, humanity is gone FOREVER
+and
+* 99.9% of humanity dies but not everyone, so given enough time humanity could build itself back up
+
+...is absolutely huge.  
+We should _of course_ avoid the second scenario as well, but I think that not enough people appreciate the massive difference between the two. 
+
+As I see it, Human SuperGenius AIs cannot turn the solar system into a giant computer network where no intelligent life survives for a millisecond (microscopic enough life like water bears, maybe).  
+But of course they can absolutely do enormous bad:
+- Nuclear war 
+- Helping dictators build the perfect dictatorship
+- Help build the ASI that will turn the solar system into a giant computer network...
+
 Why might I be wrong?
