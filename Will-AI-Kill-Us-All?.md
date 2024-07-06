@@ -4,44 +4,45 @@ Probably!
 
 A better question could be:   
    
-### Will _we_ build an AI that will kill us all?**  
+### Will _we_ build an AI that will kill us all?  
   
 Probably!
 
-Here are all my core assumptions, laid simply.
+Here are my core assumptions.
 
-* An AI can have its own goals, different from ours. It might kill us because we are in the way, because we try to switch it off, or because it would be afraid we'd create another AI to rival itself. 
-* We currently do not know how to reliably instill our values inside of an AI
-* We will not change that because we (1) are in a capitalist society that struggles to cooperate (2) are in a multipolar world (3) have enough scientists in denial about AI X-risk.
+* An AI can have its own goals, different from ours. It might kill us because we are in the way, because we try to switch it off, or because it would be afraid we'd create another AI to rival itself. (It wouldn't wipe out humanity for the latter two reasons. My guess is humanity would be wiped out because we're using space that could be better used for other stuff. If you convert earth to a factory, everything that is not your factory probably dies) 
+* We currently do not know how to reliably instill our values inside of an AI. Despite our best efforts, AIs do not always behave in ways we approve of. 
+* We will most likely not figure out alignment in time because we (1) are in a capitalist society that struggles to cooperate (2) are in a multipolar world (3) have enough scientists in denial about AI X-risk.
 
-I think that if we lived in a one-country world, we would have less of a problem. Enough people might agree that AI can kill us, and the government might forbid large clusters or straight-up any AI research that is not extremely narrow in scope.   
-However, in a world where you, as the American or the British lab, fear China (and are also biased towards developing capabilities because it makes you a trillionaire) you can convince yourself and your government that we should accelerate towards AI because better we have it than them.
+I think that if we lived in a one-country world, we would have less of a problem. Enough people might agree that AI is an existential risk, and the government might decide to forbid large clusters or straight-up any AI research that is not extremely narrow in scope.   
+However, in a world where you, as the American or the British lab, fear China (and are also biased in favor developing capabilities because it makes you a trillionaire) you can convince yourself and your government that we should accelerate towards AI because you are more afraid of China getting it than anyone getting it.
 Thus you build AI that is not safe.  
-It looks pretty good to you in training, and then you're dead.  
+It looks pretty good to you in training, for a few years you are a trillionaire, and then you're dead.  
 
 With LLMs getting smarter at each new release, it looks like we'll get AGI/ASI between 2025 to 2027. Then it's Goodbye World!
 
-...is what I have believed for the last 5 years. 
+This is a good summary what I have believed for the last 5 years. Over the last few months my beliefs have changed a little. 
 
-Did my beliefs change much?  
+Did they change much?  
   
-About the fundamental X-risk of AI - No.
+About the fundamental existential risk of AI - No.
   
-About our ability to cooperate as a species - No.  
+About our difficulties to cooperate as a species - No.  
   
 About us _eventually_ building an AI that will kill us all - No.
   
-About _LLMs_ killing us all - **Maybe**.  
+About _LLMs_ killing us all - **Maybe**!  
   
 The new question is: 
 
 # Will AI Kill Us All Within the Next 3 Years?
 
+Sub question: Will something _else_ kill us in the next 3 years?
+
 My beliefs, as of late: 
 
-* LLMs alone probably kill Us All (80% confidence)
-* LLMs + bad actors cannot kill Us All (40% confidence)
-* While commercial uses of LLMs will grow and an abundance of LLMs R&D will flourish, research into novel AIs will slow down - perhaps not to another AI Winter, but to an AI fall (30%-60% confidence)
+* LLMs alone will not kill us all (80% confidence)
+* While commercial uses of LLMs will grow and an abundance of LLMs R&D will flourish, research into novel AIs will slow down - perhaps not to another AI Winter, but to an AI fall (50% confidence)
   
 Why did I move away from believing LLMs (think GPT-7) would kill us?
   
