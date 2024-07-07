@@ -46,7 +46,7 @@ My beliefs, as of late:
   
 Why did I move away from believing LLMs (think GPT-7) would kill us?
   
-It's a mix of my personal experience using LLMs (mostly GPT4/4o and Claude 3.5 sonnet) and of my reading/listening to people working on or close to AI - like Yann LeCun, David Shapiro, Leopold Aschenbrenner. You could say that I come at it from an Eliezer Yudkowsky + Paul Christiano perspective.     
+It's a mix of my personal experience using LLMs (mostly GPT4/4o and Claude 3.5 sonnet) and of my reading/listening to people working on or close to AI - like Yann LeCun, David Shapiro, Leopold Aschenbrenner. You could say that I come at it from an Eliezer Yudkowsky perspective - quite Doomy.     
   
 I previously modeled the progress rate of the LLMs, from one iteration to the next, as an exponential to infinite intelligence.  
 Now I model it as as an exponential to genius human intelligence. This alone would be an existential crisis, if LLMs were agentic.   
@@ -90,12 +90,12 @@ and
 ...is absolutely huge.  
 We should _of course_ avoid the second scenario as well, but I think that not enough people appreciate the massive difference between the two. 
 
-As I see it, Human SuperGenius AIs cannot turn the solar system into a giant computer network where no intelligent life survives for a millisecond (microscopic enough life like tardigrades, maybe).  
-But of course they can still do enormous bad:
+As I see it, Human SuperGenius AIs cannot turn the solar system into a giant computer network where no intelligent life survives for a millisecond (microscopic enough life like tardigrades, maybe).   
+But of course they can still do enormous bad:  
 - Help create super dangerous weapons
 - Help build & maintain the perfect dictatorship
-- Help build the ASI that will turn the solar system into a giant computer network... 
-
+- Help build the ASI that will turn the solar system into a giant computer network...   
+  
 So yeah, still not amazing. 
 
 Still, compared to my previous model (we die in 2027), with this one we get several _more_ years for potential good:
@@ -105,7 +105,15 @@ Still, compared to my previous model (we die in 2027), with this one we get seve
 - Surprise global agreement to boost alignment progress
 - ASI research is harder than we thought or needs more compute/hardware than we have, and stalls more than expected
 
-
+I want to emphasize here that while I have become more relaxed about the immediate future, I'm still not very relaxed about the slightly further future.   
+In a way, the relaxation that I'm feeling is: I thought we would all die in 2 years. Now I think we'll all die in 5-15 years. And I'm much less confident about the 5-15 years estimation because I do noy know how long the next innovation will take to emerge.  
+Either way, to quote [Rob Bensinger](https://forum.effectivealtruism.org/posts/RTHFCRLv34cewwMr6/response-to-aschenbrenner-s-situational-awareness):
+> Someday superintelligence could indeed become more than a doomsday device, but that's the sort of thing that looks like a realistic prospect if ASI is 50 or 150 years away and we fundamentally know what we're doing on a technical level — not if it's more like 5 or 15 years away, as Leopold and I agree.
+  
+Translation: if AGI is 5-15 years away, we all die when it arrives.  
+  
+And yet! I'm still feeling a HUGE RELIEF at the idea that I might have an extra 3-13 years. Almost ecstatic. Despite the trillionaires and their labs' hurrying us towards extinction.  
+  
 Why might I be wrong?
 
 
