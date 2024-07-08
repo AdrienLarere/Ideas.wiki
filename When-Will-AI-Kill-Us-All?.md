@@ -4,28 +4,22 @@ _Some definitions at the end_
 
 Probably!
 
-A better question could be:   
-   
-### Will _we_ build an AI that will kill us all?  
-  
-Probably!
-
 Here are my core assumptions.
 
-* An AI can have its own goals, different from ours. It might kill us because we are in the way, because we try to switch it off, or because it would be afraid we'd create another AI to rival itself. (It wouldn't wipe out humanity for the latter two reasons. My guess is humanity would be wiped out because we're using space that could be better used for other stuff. If you convert earth to a factory, everything that is not your factory probably dies) 
-* We currently do not know how to reliably instill our values inside of an AI. Despite our best efforts, AIs do not always behave in ways we approve of. 
-* We will most likely not figure out alignment in time because we (1) are in a capitalist society that struggles to cooperate (2) are in a multipolar world (3) have enough scientists in denial about AI X-risk.
+* An AI can have its own goals, different from ours. While it could want to kill us because we'd try to switch it off, or because it would be afraid we'd create another AI to rival it, it wouldn't need to kill _everyone_ to do so. My guess is that humanity would be wiped out simply because we'd be in the way. We take space, and from the AI's perspective that space could be better used for other stuff. If you convert earth into a factory, everything that is not your factory probably dies. 
+* We currently do not know how to reliably instill our values inside of an AI. Despite our best efforts, AIs do not always behave in ways we approve of.
+* We will most likely not figure out alignment in time because we (1) are in a capitalist society that struggles to cooperate (2) are in a multipolar world (3) have enough scientists in denial about AI X-risk. This leaves us in a place where, to quote the oft-repeated Eliezer quote: "Alignment progress goes like _that_ [moves hand slowly], capabilities progress goes like _that_ [moves hand fast]".
 
 I think that if we lived in a one-country world, we would have less of a problem. Enough people might agree that AI is an existential risk, and the government might decide to forbid large clusters or straight-up any AI research that is not extremely narrow in scope.   
 However, in a world where you, as the American or the British lab, fear China (and are also biased in favor developing capabilities because it makes you a trillionaire) you can convince yourself and your government that we should accelerate towards AI because you are more afraid of China getting it than anyone getting it.
 Thus you build AI that is not safe.  
 It looks pretty good to you in training, for a few years you are a trillionaire, and then you're dead.  
 
-With LLMs getting smarter at each new release, it looks like we'll get AGI/ASI between 2025 to 2027. Then it's Goodbye World!
+With LLMs getting smarter at each new release, it looks like we'll get AGI/ASI between 2025 to 2027. Then it's Goodbye World...
 
-This is a good summary of what I have believed for the last 5 years. Over the last few months my beliefs have changed a little. Did they change much?  
+...is a good summary of what I have believed for the last 5 years. Over the last few months my beliefs have changed a little. Did they change much?  
   
-About the fundamental existential risk of AI - No.
+About the fundamental existential risk of AI (aka P(Doom)/aikilleveryonism) - No.
   
 About our difficulties to cooperate as a species - No.  
   
