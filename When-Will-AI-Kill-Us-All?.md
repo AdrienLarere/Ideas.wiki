@@ -17,7 +17,8 @@ It looks pretty good to you in training, for a few years you are a trillionaire,
 
 With LLMs getting smarter at each new release, it looks like we'll get AGI/ASI between 2025 to 2027. Then it's Goodbye World...
 
-...is a good summary of what I have believed for the last 5 years. Over the last few months my beliefs have changed a little. Did they change much?  
+...is a good summary of what I have believed for the last 5 years. Over the last few months however, my beliefs have changed. 
+What's changed?  
   
 About the fundamental existential risk of AI (aka P(Doom)/aikilleveryonism) - No.
   
@@ -25,16 +26,12 @@ About our difficulties to cooperate as a species - No.
   
 About us _eventually_ building an AI that will kill us all - No.
   
-About _LLMs_ killing us all - **Maybe**!  
+About _LLMs_ killing us all - **Maybe**! That's where I've changed my mind.  
+   
+What gives?  
   
-The new question is: 
-
-# Will AI Kill Us All Within the Next 3 Years?
-
-Sub question: Will something _else_ kill us in the next 3 years?
-
-My beliefs, as of late: 
-
+My beliefs, as of late:   
+   
 * LLMs alone will not kill us all (80% confidence)
 * While commercial uses of LLMs will grow and an abundance of LLMs R&D will flourish, research into novel AIs will slow down - perhaps not to another AI Winter, but to an AI fall (50% confidence)
   
