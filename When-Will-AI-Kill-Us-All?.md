@@ -7,27 +7,28 @@ Probably!
 Here are my core assumptions.
 
 * We will be able to build an AI more intelligent than us, where intelligence is understood as the ability to achieve goals. 
-* Such an AI can have its own goals, different from ours. While it could want to kill us because we'd try to switch it off, or because it would be afraid we'd create another AI to rival it (oft brought up scenarios), it wouldn't need to kill _everyone_ to do so. My guess is that humanity would most likely be wiped out by a smarter-than-us AI because we'd be in the way. We take space, and from the AI's perspective that space could be better used for other stuff. If you convert earth into a factory, everything that is not your factory probably dies. 
+* Such an AI can have its own goals, different from ours. While it could want to kill us because we'd try to switch it off or because it would be afraid we'd create another AI to rival it (oft brought up scenarios), it wouldn't need to kill _everyone_ to do so. My guess is that humanity would most likely be wiped out by a smarter-than-us AI because we'd be in the way. We take space, and from the AI's perspective that space could be better used for other stuff. If you convert earth into a factory, everything that is not your factory probably dies. 
 * We currently do not know how to reliably instill our values inside of an AI. Despite our best efforts, AIs do not always behave in ways we approve of. In other words, we do not know how to make the AI care about us more than superficially. We don’t know how to make sure that, when the AI needs nothing from us and cannot be switched off, it will (a) keep us around (b) keep us around in a way that we like (c) do what we tell it to do but not in a way that accidentally kills us. 
 * We will most likely not figure out alignment in time because we (1) are in a capitalist society that struggles to cooperate (2) are in a multipolar world (3) have enough scientists in denial about AI X-risk. This leaves us in a place where, to quote the oft-repeated Eliezer quote: "Alignment progress goes like _that_ [moves hand slowly], capabilities progress goes like _that_ [moves hand fast]".
 
 I think that if we lived in a one-country world, we would have less of a problem. Enough people might agree that AI is an existential risk, and the government might decide to forbid large clusters or straight-up any AI research that is not extremely narrow in scope.   
-However, in a world where you, as the American or the British lab, fear China (and are also biased in favor developing capabilities because it makes you a trillionaire) you can convince yourself and your government that we should accelerate towards AI because you are more afraid of China getting it than anyone getting it.
+However, in a world where you (as the American or the British lab) fear China, you can convince yourself and your government that we should accelerate towards AI because you are more afraid of _China_ getting it than _anyone_ getting it.  
+This delusion is of course supported by the fact that building such AIs makes you a trillionaire.   
 Thus you build AI that is not safe.  
-It looks pretty good to you in training, for a few years you are a trillionaire, and then you're dead.  
+It looks pretty good to you in training. For a few years you swim in money, enjoy amazing innovations, and then you're dead.  
 
 With LLMs getting smarter at each new release, it looks like we'll get AGI/ASI between 2025 to 2027. Then it's Goodbye World...
 
 ...is a good summary of what I have believed for the last 5 years. Over the last few months however, my beliefs have changed. 
 What's changed?  
   
-About the fundamental existential risk of AI (aka P(Doom)/aikilleveryonism) - No.
+About the fundamental existential risk of AI (aka P(Doom)/aikilleveryonism) - Nothing.
   
-About our difficulties to cooperate as a species - No.  
+About our difficulties to cooperate as a species - Nothing.  
   
-About us _eventually_ building an AI that will kill us all - No.
+About us _eventually_ building an AI that will kill us all - Nothing.
   
-About _LLMs_ killing us all - **Maybe**! That's where I've changed my mind.  
+About _LLMs_ killing us all - **Some**! That's where I've changed my mind.  
    
 What gives?  
   
