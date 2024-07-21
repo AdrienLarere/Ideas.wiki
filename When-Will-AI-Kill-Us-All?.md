@@ -85,7 +85,7 @@ We should _of course_ avoid the second scenario as well, but I think that not en
 
 As I see it, Human SuperGenius AIs cannot turn the solar system into a giant computer network where no intelligent life survives for a millisecond.   
 But of course they can still do enormous bad:  
-- Help create super dangerous weapons and virus 
+- Help create super dangerous weapons and viruses  
 - Help build & maintain the perfect dictatorship
 - Help build the ASI that will turn the solar system into a giant computer network...   
   
