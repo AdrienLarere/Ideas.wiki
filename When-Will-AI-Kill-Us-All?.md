@@ -16,7 +16,7 @@ This delusion is of course supported by the fact that building such AIs makes yo
 Thus you build AI that is not safe.  
 It looks pretty good to you in training. For a few years you swim in money, enjoy amazing innovations, and then you're dead.  
 
-With LLMs getting smarter at each new release, it looks like we'll get AGI/ASI (human-level intelligence/superintelligence) between 2025 and 2027?   Then it's Goodbye World...
+With LLMs getting smarter at each new release, it looks like we'll get ASI (Artificial Super Intelligence) between 2025 and 2027?   Then it's Goodbye World...
 
 ...is a good summary of what I have believed for the last 5 years. Over the last few months however, my beliefs have changed. 
 Which ones?  
@@ -100,10 +100,11 @@ Still, compared to my previous model (we die in 2027), with this one we get seve
 
 I want to emphasize here that while I have become more relaxed about the immediate future, I'm still not very relaxed about the slightly further future.   
 In a way, the relaxation that I'm feeling is: I thought we would all die in 2 years. Now I think we'll all die in 5-15 years. And I'm much less confident about the 5-15 years estimation because I do noy know how long the next innovation will take to emerge.  
+  
 Either way, to quote [Rob Bensinger](https://forum.effectivealtruism.org/posts/RTHFCRLv34cewwMr6/response-to-aschenbrenner-s-situational-awareness):
 > Someday superintelligence could indeed become more than a doomsday device, but that's the sort of thing that looks like a realistic prospect if ASI is 50 or 150 years away and we fundamentally know what we're doing on a technical level — not if it's more like 5 or 15 years away, as Leopold and I agree.
   
-Translation: if AGI is 5-15 years away, we all die when it arrives.  
+Translation: if ASI is 5-15 years away, we all die when it arrives.  
   
 And yet! I'm still feeling a HUGE RELIEF at the idea that I might have an extra 3-13 years. Almost ecstatic. Despite the trillionaires and their labs' hurrying us towards extinction.  
   
@@ -117,4 +118,4 @@ Why might I be wrong?
 - I may be right and 99.9% of us die because a human used an LLM to create a virus which only 0.1% of humanity has an immunity to. Better than extinction, still terrible. 
 
 
-Thank you for reading!
+Thank you for reading. 
