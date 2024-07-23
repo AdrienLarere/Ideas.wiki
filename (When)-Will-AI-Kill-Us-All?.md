@@ -1,3 +1,5 @@
+_Still a WIP, I don't like my overconfident tone, and that I give % predictions in some places but not others. Been writing a little bit every day since ~July 15_
+
 ### Will AI Kill Us All?
 
 Probably!
