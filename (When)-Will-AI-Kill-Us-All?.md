@@ -1,4 +1,4 @@
-_Still a WIP, I don't like my overconfident tone, and that I give % predictions in some places but not others. Been writing a little bit every day since ~July 15_
+_Still a WIP, I don't like my overconfident tone and that I give % predictions in some places but not others. Been writing a little bit every day since ~July 15_
 
 ### Will AI Kill Us All?
 
@@ -112,12 +112,15 @@ And yet! I'm still feeling a HUGE RELIEF at the idea that I might have an extra 
   
 ***
   
-Why might I be wrong?
+Where might I be wrong? [A number of these points came from asking Claude 3.5 to criticize the essay]
 
 - LLMs could be harnessed by agents: you build an AI with goals that is capable of interacting with the real world. It uses LLMs to outsource its thinking. If it finds a way to jailbreak the LLM’s moral guardrails, this could be an existential threat. Maybe this is right around the corner. My reason for not being overly worried of this is that so far such attempts (visible to the public at least) have been failures. 
 - Where the companies such as OpenAI were previously _not_ making agents, they now want to. Sam Altman has recently (Summer 24) confirmed that the next step for his models was agency. Maybe we’re not that far from doom after all? 
 - It’s very hard to confidently predict that innovations from the LLM grape _will not_ pose an existential risk.
-- I may be right and 99.9% of us die because a human used an LLM to create a virus which only 0.1% of humanity has an immunity to. Better than extinction, still terrible. 
+- Superintelligence may emerge from improving LLMs. The idea that "LLMs will asymptote to human supergenius" could be a false impression given by GPT-4o and Claude 3.5 sonnet that will crumble as new models come out. 
+- LLMs are perhaps not simply regurgitating absorbed material. They could very well have a true world model and be creative, create something new from the old.
+- Perhaps LLMs already display agentic behaviours pre-training, but RLHF and the likes erase them, making me the butt of the joke. 
+- I may be right and still, 99.9% of us die because a human used an LLM to create a virus which only 0.1% of humanity has an immunity to. Better than extinction, but still terrible. I should therefore have minimal relief. 
 
 
-Thank you for reading. 
+Thank you for reading! 
